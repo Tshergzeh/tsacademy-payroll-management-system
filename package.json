@@ -1,0 +1,25 @@
+{
+  "name": "tsacademy-payroll-management-system",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Tshergzeh/tsacademy-payroll-management-system#readme",
+  "bugs": {
+    "url": "https://github.com/Tshergzeh/tsacademy-payroll-management-system/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tshergzeh/tsacademy-payroll-management-system.git"
+  },
+  "license": "MIT",
+  "author": "Oluwasegun Ige",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
